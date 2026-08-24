@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="丁后栋的个人作品集——北京印刷学院 信息安全专业">
+  <title>丁后栋 · 个人作品集</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== 区块一：导航栏 ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">丁后栋<span class="logo-dot">.</span></a>
+
+      <!-- 桌面端菜单 -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link">首页</a>
+        <a href="#about" class="nav-link">关于我</a>
+        <a href="#works" class="nav-link">作业归档</a>
+        <a href="#message" class="nav-link">留言板</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- 交互①：暗黑模式切换（按钮文字随之切换） -->
+        <button class="theme-toggle" id="themeToggle" aria-label="切换主题">🌙 暗黑模式</button>
+        <!-- 移动端汉堡按钮 -->
+        <button class="hamburger" id="hamburger" aria-label="展开菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== 区块二：个人简介（Hero） ===================== -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-greeting">👋 你好，我是</p>
+        <h1 class="hero-name">丁后栋</h1>
+        <p class="hero-role">信息安全专业 · 前端开发爱好者</p>
+        <p class="hero-desc">
+          北京印刷学院 信息安全专业本科生。热爱编程，乐于用代码把想法变成作品。
+          专注于原生 Web 开发，正在持续精进前端与编程基础。
+        </p>
+        <div class="hero-btns">
+          <a href="#works" class="btn btn-primary">查看作品</a>
+          <!-- 交互②：按钮文字切换（点击复制邮箱） -->
+          <button class="btn btn-ghost" id="emailBtn">📧 复制邮箱</button>
+        </div>
+        <div class="hero-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">C 语言</span>
+          <span class="tag">嵌入式</span>
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <!-- 纯 CSS 头像卡片，无需外部图片 -->
+        <div class="avatar-card">
+          <div class="avatar-emoji">🧑‍💻</div>
+          <p class="avatar-name">丁后栋</p>
+          <p class="avatar-school">北京印刷学院</p>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="向下滚动">↓</a>
+  </section>
+
+  <!-- ===================== 关于我 ===================== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title">关于我</h2>
+      <p class="section-sub">About Me</p>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>🎓 教育背景</h3>
+          <p>北京印刷学院 · 信息安全专业（信安 1 班）</p>
+          <p>学习方向：Web 前端、程序设计基础、嵌入式开发。</p>
+        </div>
+        <div class="about-card">
+          <h3>💡 技能栈</h3>
+          <ul class="skill-list">
+            <li>前端：HTML / CSS / JavaScript（原生）</li>
+            <li>编程：C 语言、数据结构基础</li>
+            <li>硬件：Keil 单片机、STC 系列开发</li>
+            <li>工具：VS Code、Git、Office</li>
+          </ul>
+        </div>
+        <div class="about-card">
+          <h3>🚀 自我评价</h3>
+          <p>踏实认真、乐于钻研，喜欢用「先动手、再复盘」的方式学习新知识。
+             暑假坚持自主深耕前端与编程基础，目标是把每个小项目都做得干净、完整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 区块三：作业归档 ===================== -->
+  <section class="section works" id="works">
+    <div class="container">
+      <h2 class="section-title">作业归档</h2>
+      <p class="section-sub">My Works</p>
+
+      <div class="works-grid">
+        <!-- 项目卡片（hover 动效） -->
+        <article class="work-card">
+          <div class="work-cover" style="--c1:#667eea;--c2:#764ba2;">💻</div>
+          <div class="work-body">
+            <h3>个人作品集网站</h3>
+            <p>原生 HTML + CSS + JS 单页网站，含暗黑模式、留言板等交互。本项目。</p>
+            <div class="work-meta">
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+              <span class="badge">JS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-cover" style="--c1:#f093fb;--c2:#f5576c;">📚</div>
+          <div class="work-body">
+            <h3>程序设计基础大作业</h3>
+            <p>C 语言课程综合项目，覆盖数组、指针、结构体等核心语法点的实践。</p>
+            <div class="work-meta">
+              <span class="badge">C 语言</span>
+              <span class="badge">算法</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-cover" style="--c1:#4facfe;--c2:#00f2fe;">🎨</div>
+          <div class="work-body">
+            <h3>公益作品设计</h3>
+            <p>平面设计类公益作品，从创意构思到成品输出，兼顾主题表达与视觉美感。</p>
+            <div class="work-meta">
+              <span class="badge">设计</span>
+              <span class="badge">创意</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-cover" style="--c1:#43e97b;--c2:#38f9d7;">🔌</div>
+          <div class="work-body">
+            <h3>单片机小项目</h3>
+            <p>基于 Keil + STC 的嵌入式实验，点亮 LED、按键、串口通信等基础驱动练习。</p>
+            <div class="work-meta">
+              <span class="badge">嵌入式</span>
+              <span class="badge">Keil</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 简易留言板 ===================== -->
+  <section class="section message" id="message">
+    <div class="container message-inner">
+      <h2 class="section-title">留言板</h2>
+      <p class="section-sub">Leave a Message</p>
+
+      <!-- 交互③：简易留言输入框 -->
+      <form class="message-form" id="messageForm">
+        <input type="text" id="nameInput" placeholder="你的昵称（选填）" maxlength="20">
+        <textarea id="msgInput" placeholder="说点什么吧…（提交后立即显示在下方）" rows="3" required></textarea>
+        <button type="submit" class="btn btn-primary">发表留言</button>
+      </form>
+
+      <ul class="message-list" id="messageList">
+        <!-- 留言通过 JS 动态插入到这里 -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== 区块四：页脚 ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 丁后栋 · 个人作品集</p>
+      <p class="footer-note">用原生 HTML + CSS + JavaScript 构建 · 暑期自主学习任务一</p>
+      <a href="#home" class="back-top" id="backTop" aria-label="回到顶部">↑ 回到顶部</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
