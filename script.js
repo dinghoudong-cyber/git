@@ -5,7 +5,7 @@
    ============================================================ */
 
 // 待复制的邮箱（可替换成你自己的邮箱）
-const CONTACT_EMAIL = "example@bigc.edu.cn";
+const CONTACT_EMAIL = "1649435028@qq.com";
 
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();       // 交互① 暗黑模式切换
